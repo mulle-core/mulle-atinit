@@ -3,20 +3,12 @@
 
 
 
+* Point mulle-sde references to https://mulle-sde.github.io/
+* Rename the "Legacy Installation" section to "Manual Installation"
 
 
-
-
-* Document ``MULLE__ATINIT_VERSION`` bump to `0.3.3`
-* Note that the bump was accompanied only by comment changes in generated reflect headers
-
-
-* Document ``MULLE__ATINIT_VERSION`` bump to `0.3.3`
-* Note that the bump was accompanied only by comment changes in generated reflect headers
-
-
-
-* corrected the Windows all-load build guard macro name, so DllMain is no longer compiled into all-load builds
+* point mulle-sde references to the new homepage https://mulle-sde.github.io/
+* rename the "Legacy Installation" section to "Manual Installation"
 
 ### 0.3.2
 
