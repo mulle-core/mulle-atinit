@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( mulle-atinit VERSION 0.3.3 LANGUAGES C)
+project( mulle-atinit VERSION 0.3.4 LANGUAGES C)
 
 #
 # The library advertises ANSI/ISO C (see the "std" and "apis" badges in the

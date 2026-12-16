@@ -54,7 +54,7 @@
 #endif
 
 
-#define MULLE__ATINIT_VERSION  ((0UL << 20) | (3 << 8) | 3)
+#define MULLE__ATINIT_VERSION  ((0UL << 20) | (3 << 8) | 4)
 
 
 static inline unsigned int   mulle_atinit_get_version_major( void)
